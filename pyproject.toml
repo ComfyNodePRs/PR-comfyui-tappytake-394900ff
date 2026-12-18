@@ -1,0 +1,17 @@
+[project]
+name = "tappytake"
+description = "TappyTake for ComfyUI: turn a prompt into a 30-second AI video with sound (dialogue, effects, music). Needs a TappyTake Pro or Studio API key."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/TappyTake/comfyui-tappytake"
+Homepage = "https://tappytake.com/developers#comfyui"
+Documentation = "https://tappytake.com/developers#comfyui"
+"Bug Tracker" = "https://github.com/TappyTake/comfyui-tappytake/issues"
+
+[tool.comfy]
+PublisherId = "tappytake"
+DisplayName = "TappyTake"
+Icon = "https://raw.githubusercontent.com/TappyTake/comfyui-tappytake/main/icon.png"

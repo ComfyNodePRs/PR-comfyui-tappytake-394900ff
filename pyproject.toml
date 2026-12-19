@@ -1,7 +1,7 @@
 [project]
 name = "tappytake"
 description = "30-second AI videos with sound in one node: dialogue, effects and music, three connected shots in a single take. Prompt in, MP4 out. Needs a TappyTake Pro/Studio API key."
-version = "1.0.2"
+version = "1.0.3"
 license = { file = "LICENSE" }
 dependencies = []
 
